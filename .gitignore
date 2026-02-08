@@ -8,15 +8,15 @@ venv/
 .vscode/
 
 # Runtime outputs
-events/
-db/
+# events/
+# db/
 
 # Zone definitions
-zones/*.json
+# zones/*.json
 
 # Face auth assets and caches
 authorized_faces/*.jpg
 authorized_faces/*.pkl
 
 # Model weights
-yolov8n.pt
+# yolov8n.pt
