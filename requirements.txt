@@ -1,0 +1,11 @@
+ultralytics
+opencv-python
+numpy
+scipy
+deepface
+tensorflow
+pandas
+tqdm
+pillow
+tf-keras
+pygame
